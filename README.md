@@ -1,17 +1,33 @@
-# React + Vite
+# 📺 YouTube Clone Project
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+This repository contains a fully functional YouTube Clone project built with React and Vite. The application fetches video data, including live broadcasts, through API requests and replicates many core features of YouTube. Users can explore trending and live videos, watch previews on hover, view detailed video pages with comments and likes, and access related content. The project emphasizes responsive design, smooth navigation, and interactive functionality to provide a real YouTube-like experience.
 
-Currently, two official plugins are available:
+## 🚀 Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+- Browse trending and live videos dynamically via API  
+- Video preview on hover, similar to YouTube Shorts playback  
+- Detailed video pages with real-time comments and likes  
+- Sidebar with related content suggestions  
+- Interactive search functionality for videos and channels  
+- Fully responsive and fast interface using Tailwind CSS  
+- Smooth navigation and routing with React Router  
+- Custom backend API handling using `server.js`  
 
-## React Compiler
+## 🛠️ Technologies Used
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+### 💻 Frontend
+- React  
+- Vite  
+- Tailwind CSS  
+- React Router DOM  
+- Axios  
+- React Icons  
+- React Player  
+- Millify  
 
-## Expanding the ESLint configuration
+### 🖥️ Backend / Tools
+- `server.js` (custom API handler)  
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
-# youtube-clone
+## 📸 Project Preview
+
+![Project Demo](youtube-clone.gif)
